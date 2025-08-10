@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Gjirafa",
+    "path": "/companies/logo-2.svg",
+    "id": 1
+  },
+  {
+    "name": "Neptun",
+    "path": "/companies/logo.png",
+    "id": 2
+  },
+  {
+    "name": "Google",
+    "path": "/companies/google.webp",
+    "id": 3
+  },
+  {
+    "name": "Online Taxi",
+    "path": "/companies/Taxi_WEB_logo.png",
+    "id": 4
+  },
+  {
+    "name": "meta",
+    "path": "/companies/meta.svg",
+    "id": 5
+  },
+  {
+    "name": "microsoft",
+    "path": "/companies/microsoft.webp",
+    "id": 6
+  },
+  {
+    "name": "netflix",
+    "path": "/companies/netflix.png",
+    "id": 7
+  },
+  {
+    "name": "uber",
+    "path": "/companies/uber.svg",
+    "id": 8
+  } 
+]
